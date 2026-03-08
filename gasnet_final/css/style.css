@@ -1,0 +1,253 @@
+/* =========================
+   ROOT COLORS
+========================= */
+
+:root{
+
+--primary:#16a34a;
+--primary-dark:#15803d;
+--secondary:#22c55e;
+
+--dark:#0f172a;
+--text:#1e293b;
+--text-light:#64748b;
+
+--white:#ffffff;
+--bg:#f8fafc;
+
+--border:#e2e8f0;
+--accent-glow:#22c55e;
+--bg-elevated:#f1f5f9;
+--text-lo:#94a3b8;
+
+}
+
+
+body{
+
+font-family:'Inter',sans-serif;
+background:var(--bg);
+color:var(--text);
+line-height:1.6;
+
+}
+
+h1,h2,h3,h4{
+
+color:var(--dark);
+
+}
+h1{
+   font-size: 4rem;
+}
+h2{
+   font-size: 2rem;
+   
+}
+p{
+
+color:var(--text-light);
+
+}
+.card{
+   padding-bottom: 30px;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navstyle{
+
+background:white;
+border-bottom:1px solid var(--border);
+padding:14px 0;
+
+}
+
+.navbar-brand{
+
+font-weight:700;
+font-size:1.4rem;
+color:var(--dark)!important;
+
+}
+
+.navbar-brand span{
+
+color:var(--primary);
+
+}
+
+.nav-link{
+
+color:var(--text)!important;
+font-weight:500;
+transition:.3s;
+
+}
+
+.nav-link:hover{
+
+color:var(--primary)!important;
+
+}
+
+.active-page{
+
+color:var(--primary)!important;
+
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.btn-main{
+
+background:var(--primary);
+color:white;
+padding:10px 22px;
+border-radius:8px;
+text-decoration:none;
+font-weight:600;
+border:2px solid var(--primary);
+transition:.3s;
+
+}
+
+.btn-main:hover{
+
+background:var(--primary-dark);
+border-color:var(--primary-dark);
+color:white;
+
+}
+
+.btn-outline{
+
+border:2px solid var(--primary);
+color:var(--primary);
+padding:10px 22px;
+border-radius:8px;
+text-decoration:none;
+font-weight:600;
+transition:.3s;
+
+}
+
+.btn-outline:hover{
+
+background:var(--primary);
+color:white;
+
+}
+
+/* =========================
+   SECTION LABEL
+========================= */
+
+.section-label{
+
+display:inline-flex;
+align-items:center;
+gap:8px;
+background:#ecfdf5;
+color:var(--primary);
+padding:6px 14px;
+border-radius:20px;
+font-size:.8rem;
+margin-bottom:15px;
+
+}
+
+.dot{
+
+width:8px;
+height:8px;
+background:var(--primary);
+border-radius:50%;
+
+}
+
+/* =========================
+   CARDS
+========================= */
+
+.glass-card{
+
+background:white;
+border:1px solid var(--border);
+border-radius:14px;
+padding:30px;
+transition:.3s;
+
+}
+
+.glass-card:hover{
+
+transform:translateY(-5px);
+box-shadow:0 10px 30px rgba(0,0,0,0.05);
+
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.foot{
+
+background:white;
+border-top:1px solid var(--border);
+
+}
+
+.foot a{
+
+text-decoration:none;
+color:var(--text-light);
+
+}
+
+.foot a:hover{
+
+color:var(--primary);
+
+}
+
+.icon-box{
+
+width:36px;
+height:36px;
+border-radius:8px;
+background:#ecfdf5;
+display:flex;
+align-items:center;
+justify-content:center;
+color:var(--primary);
+transition:.3s;
+
+}
+
+.icon-box:hover{
+
+background:var(--primary);
+color:white;
+
+}
+
+/* =========================
+   UTILITIES
+========================= */
+
+.bg-light-green{
+
+background:#f0fdf4;
+
+}
+
+.border-soft{
+
+border:1px solid var(--border);
+
+}

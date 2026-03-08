@@ -1,0 +1,250 @@
+/* =========================
+ABOUT HERO
+========================= */
+
+.about-hero{
+
+padding:140px 0 70px;
+text-align:center;
+max-width:800px;
+margin:auto;
+
+}
+
+.about-hero .lead{
+
+max-width:650px;
+margin:auto;
+
+}
+
+.text-gradient{
+
+color:var(--primary);
+
+}
+
+/* =========================
+STATS STRIP
+========================= */
+
+.stats-strip{
+
+background:white;
+border-top:1px solid var(--border);
+border-bottom:1px solid var(--border);
+padding:40px 0;
+
+}
+
+.stat-item{
+
+padding:10px;
+
+}
+
+.stat-num{
+
+font-size:2.5rem;
+font-weight:700;
+color:var(--primary);
+
+}
+
+.stat-label{
+
+font-size:.9rem;
+color:var(--text-light);
+
+}
+
+.stat-divider{
+
+width:1px;
+background:var(--border);
+height:60px;
+margin:auto;
+
+}
+
+/* =========================
+TRIFECTA THEORY
+========================= */
+
+.trifecta-section{
+
+padding:90px 0;
+
+}
+
+.trifecta-card{
+
+background:white;
+border:1px solid var(--border);
+border-radius:14px;
+padding:40px 30px;
+text-align:center;
+transition:.3s;
+height:100%;
+
+}
+
+.trifecta-card:hover{
+
+transform:translateY(-6px);
+box-shadow:0 15px 40px rgba(0,0,0,0.05);
+
+}
+
+.trifecta-num{
+
+font-size:.9rem;
+font-weight:700;
+color:var(--primary);
+margin-bottom:10px;
+
+}
+
+.trifecta-icon{
+
+font-size:30px;
+margin-bottom:15px;
+
+}
+
+.trifecta-card h3{
+
+font-size:1.3rem;
+margin-bottom:10px;
+
+}
+
+/* =========================
+ABOUT STORY
+========================= */
+
+.about-story-section{
+
+padding:90px 0;
+background:#f8fafc;
+
+}
+
+.about-story-alt{
+
+padding:90px 0;
+background:white;
+
+}
+
+.about-img-wrap{
+
+border-radius:14px;
+overflow:hidden;
+border:1px solid var(--border);
+
+}
+
+.about-img-wrap img{
+
+width:100%;
+display:block;
+
+}
+
+/* =========================
+SGE SECTION
+========================= */
+
+.sge-section{
+
+padding:90px 0;
+background:#f0fdf4;
+
+}
+
+.sge-wrap{
+
+max-width:900px;
+margin:auto;
+border-radius:16px;
+overflow:hidden;
+border:1px solid var(--border);
+box-shadow:0 20px 40px rgba(0,0,0,0.05);
+
+}
+
+/* =========================
+TEAM SECTION
+========================= */
+
+.team-section{
+
+padding:90px 0;
+
+}
+
+.team-card{
+
+background:white;
+border:1px solid var(--border);
+border-radius:16px;
+overflow:hidden;
+transition:.3s;
+height:100%;
+
+}
+
+.team-card:hover{
+
+transform:translateY(-6px);
+box-shadow:0 20px 40px rgba(0,0,0,0.05);
+
+}
+
+.team-card-img{
+
+width:100%;
+height:220px;
+object-fit:cover;
+background:#f8fafc;
+
+}
+
+.team-card-body{
+
+padding:25px;
+
+}
+
+.team-card-body h3{
+
+font-size:1.2rem;
+margin-bottom:5px;
+
+}
+
+.role{
+
+font-size:.85rem;
+color:var(--primary);
+margin-bottom:10px;
+
+}
+
+.team-card-body p{
+
+font-size:.9rem;
+color:var(--text-light);
+
+}
+
+/* =========================
+CTA FIX
+========================= */
+
+.cta-box{
+
+margin-top:40px;
+
+}

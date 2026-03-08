@@ -1,0 +1,207 @@
+/* HERO */
+
+.services-hero{
+
+padding:160px 0 90px;
+text-align:center;
+
+}
+
+.services-hero p{
+
+max-width:640px;
+
+}
+
+
+/* TECH STRIP */
+
+.tech-strip{
+
+padding:40px 0;
+border-top:1px solid var(--bg-border);
+border-bottom:1px solid var(--bg-border);
+
+}
+
+.tech-item{
+
+display:flex;
+align-items:center;
+gap:10px;
+
+background:var(--bg-surface);
+padding:10px 16px;
+
+border-radius:var(--r-sm);
+border:1px solid var(--bg-border);
+
+font-size:.85rem;
+
+}
+
+.tech-item-icon{
+
+color:var(--accent);
+
+}
+
+
+/* SERVICES */
+
+.services-grid{
+
+padding:var(--sp-xl) 0;
+
+}
+
+.service-card{
+
+background:var(--bg-surface);
+border:1px solid var(--bg-border);
+border-radius:var(--r-md);
+
+padding:32px;
+
+transition:.35s;
+
+}
+
+.service-card:hover{
+
+transform:translateY(-8px);
+border-color:var(--bg-border-hi);
+
+}
+
+.service-icon{
+
+font-size:26px;
+margin-bottom:16px;
+
+}
+
+.service-features{
+
+margin-top:20px;
+padding-left:18px;
+
+font-size:.9rem;
+
+}
+
+.service-features li{
+
+margin-bottom:6px;
+color:var(--text-lo);
+
+}
+
+
+/* PROCESS */
+
+.process-section{
+
+padding:var(--sp-xl) 0;
+
+}
+
+.process-step{
+
+display:flex;
+gap:20px;
+
+margin-bottom:40px;
+
+}
+
+.process-step-num{
+
+width:42px;
+height:42px;
+
+border-radius:50%;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+background:var(--accent);
+color:#fff;
+
+font-weight:600;
+
+}
+
+.process-step-content p{
+
+color:var(--text-lo);
+
+}
+
+
+/* PRICING */
+
+.pricing-section{
+
+padding:var(--sp-xl) 0;
+background:var(--bg-surface);
+
+}
+
+.pricing-card{
+
+background:var(--bg-main);
+border:1px solid var(--bg-border);
+border-radius:var(--r-md);
+
+padding:35px;
+
+text-align:center;
+
+}
+
+.pricing-card.featured{
+
+border-color:var(--accent);
+
+}
+
+.pricing-price{
+
+font-size:2.4rem;
+font-weight:700;
+
+margin:20px 0;
+
+}
+
+.pricing-period{
+
+font-size:.8rem;
+color:var(--text-lo);
+
+}
+
+.pricing-divider{
+
+height:1px;
+background:var(--bg-border);
+margin:25px 0;
+
+}
+
+.pricing-features{
+
+list-style:none;
+padding:0;
+
+text-align:left;
+
+}
+
+.pricing-features li{
+
+margin-bottom:8px;
+
+}
